@@ -1,14 +1,21 @@
 {
-   "schema": 1,
-   "owner": "thanhmisaof",
-   "email": "thanhmis.aof@gmail.com",
-   "licenses": [
-     {          
-       "machine_id": "BUBU-224D-2B23-2DE5-571A",
-       "owner": "thanhmisaof",
-       "status": "active",    
-       "expires_at": null,
-       "note": "Primary admin machine"
-     }
-   ]   
- }  
+    "schema":  1,
+    "owner":  "thanhmisaof",
+    "email":  "thanhmis.aof@gmail.com",
+    "licenses":  [
+                     {
+                         "machine_id":  "BUBU-224D-2B23-2DE5-571A",
+                         "owner":  "thanhmisaof",
+                         "status":  "active",
+                         "expires_at":  null,
+                         "note":  "Primary admin machine"
+                     },
+                     {
+                         "machine_id":  "BUBU-EB83-1F93-C1C1-3C5A",
+                         "owner":  "BuBu",
+                         "status":  "active",
+                         "expires_at":  null,
+                         "note":  ""
+                     }
+                 ]
+}
