@@ -1,6 +1,8 @@
 {
-  "version": "2.0.0-alpha.0",
-  "release_date": "2026-12-18",
-  "release_notes": "Initial release of BuBu Management Studio",
-  "download_url": ""
+  "version": "1.0.0.0",
+  "releaseDate": "2026-12-23",
+  "releaseNotes": "Bản phát hành đầu tiên của BuBu Management Studio",
+  "downloadUrl": "https://github.com/thanhmisaof/BuBu/releases/download/v1.0.0.0/BuBu-1.0.0.0-windows-x64-20261223-1047.zip",
+  "fileName": "BuBu-1.0.0.0-windows-x64-20261223-1047.zip",
+  "fileSize": 45570405
 }
