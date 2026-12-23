@@ -1,21 +1,34 @@
 {
-    "schema":  1,
-    "owner":  "thanhmisaof",
-    "email":  "thanhmis.aof@gmail.com",
-    "licenses":  [
-                     {
-                         "machine_id":  "BUBU-224D-2B23-2DE5-571A",
-                         "owner":  "thanhmisaof",
-                         "status":  "active",
-                         "expires_at":  null,
-                         "note":  "Primary admin machine"
-                     },
-                     {
-                         "machine_id":  "BUBU-EB83-1F93-C1C1-3C5A",
-                         "owner":  "BuBu",
-                         "status":  "active",
-                         "expires_at":  null,
-                         "note":  ""
-                     }
-                 ]
+    "schema": 1,
+    "owner": "thanhmisaof",
+    "email": "thanhmis.aof@gmail.com",
+    "licenses": [
+        {
+            "machine_id": "BUBU-224D-2B23-2DE5-571A",
+            "owner": "thanhmisaof",
+            "status": "active",
+            "expires_at": null,
+            "note": "Primary admin machine"
+        },
+        {
+            "machine_id": "BUBU-EB83-1F93-C1C1-3C5A",
+            "owner": "BuBu",
+            "status": "active",
+            "expires_at": null,
+            "note": ""
+        }
+    ],
+    "dudu_hashes": [
+        "7c764ad14848be7c33255b4660c335e67643da8f27176a876251b14da24a8729",
+        "7c764ad14848be7c33255b4660c335e67643da8f27176a87615fe7de03480454",
+        "711404ea33bac5454ecb37f20ccf693ac7b061d4c00fcfb546adfeb76b7746cd",
+        "56ae872297279f848dafe893cb228367a849ac31b61cb97d6ba021e59875505e",
+        "fac75831ae9ebb1736c386f2fc0facc22eea0a6973d1a42cf5c8607d39efef50",
+        "0b9e0db9ee5c8beeb578825720117b5f85d0a362d1b6096949d954bd87d0032e",
+        "4d0f57f75e63e3d0f18d4f10170ee7796eddd75b43fe82b048cd676e0c784eab",
+        "41428b982b95b761fb74c1fcadcee4281811627b93a19f8a3a7d40829e230056",
+        "7baa647f43f7344d1cd5f79b7d0f639a53f5fd2cb78eb4cb9231e67de995dd17",
+        "43f911efcd8af00a4ed0b0cfcda7f21ea0097c75f668c4370412b9e41de44c14",
+        "48647d1eb76b2587d2c52befc880a8de697e7a1ecc2f612411ceeede29ef1549"
+    ]
 }
