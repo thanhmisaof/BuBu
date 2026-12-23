@@ -1,8 +1,9 @@
 {
-  "version": "1.0.0.0",
+  "version": "1.0.0.1",
   "releaseDate": "2026-12-23",
-  "releaseNotes": "Bản phát hành đầu tiên của BuBu Management Studio",
-  "downloadUrl": "https://github.com/thanhmisaof/BuBu/releases/download/v1.0.0.0/BuBu-1.0.0.0-windows-x64-20261223-1118.zip",
-  "fileName": "BuBu-1.0.0.0-windows-x64-20261223-1118.zip",
-  "fileSize": 45619824
+  "releaseNotes": "Cảnh báo SQL gọn một lần; sửa lỗi kết nối và reconnect; tự cập nhật khi mở app, báo bản mới ở chuông.",
+  "downloadUrl": "https://github.com/thanhmisaof/BuBu/releases/download/v1.0.0.1/BuBu-1.0.0.1-windows-x64-20261223-1527.zip",
+  "fileName": "BuBu-1.0.0.1-windows-x64-20261223-1527.zip",
+  "fileSize": 45883279,
+  "sha256": "131b3d525c38a55a2c97a42cdcddc948900bdf488eedbdaa5fbb2d64298500fe"
 }
